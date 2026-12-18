@@ -12,3 +12,8 @@ Installed for the Skill Forest (`docs/skill-forest-design.md`). Its attributes t
 ones are redirected by `gameoverse-attribute-bridge`; the rest are used as themselves. Both sides (registry sync and
 client-predicted mining/movement). `stamina` and `natural_regeneration` do nothing here (Hearty Meals replaces vanilla
 hunger healing).
+
+## Retired (2026-12-17)
+
+Stock 0.8.4 (Modrinth, 2026-11-23) includes the damage-reflection fix and replaced our 0.8.3 build (same attribute
+ids). The upstream-watch entry was removed.
